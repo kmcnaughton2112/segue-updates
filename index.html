@@ -63,8 +63,9 @@
   }
   ol { margin: 0; padding-left: 20px; }
   li { margin: 4px 0; }
-  p { margin: 0 0 10px; }
-  p:last-child { margin-bottom: 0; }
+  p { margin: 0 0 10px; text-wrap: pretty; }
+  footer p { margin: 0 0 18px; }
+  main > .card p:last-child { margin-bottom: 0; }
   .ghost {
     display: inline-block; margin-top: 4px; text-decoration: none;
     border: 1px solid var(--green); color: var(--green);
@@ -114,7 +115,9 @@
     <a class="ghost" href="https://segue.live/?trial=1">Start 30-Day Free Trial</a>
   </div>
 
-  <footer>Built for live performance and rehearsal. <a href="https://segue.live/feedback/">Tell us what would make segue better for you.</a><br>Questions or issues: <a href="mailto:segueapp.io@gmail.com">segueapp.io@gmail.com</a></footer>
+  <footer>
+    <p>Built for live performance and rehearsal.<a href="https://segue.live/feedback/" style="display:block;text-wrap:balance">Tell us what would make segue better for you.</a></p>
+    Questions or issues: <a href="mailto:segueapp.io@gmail.com">segueapp.io@gmail.com</a></footer>
 </main>
 
 <script>
